@@ -1,0 +1,9 @@
+{
+  "version": "1.0.3",
+  "notes": "التحديثات بقت بتنزل وتتثبت من جوه التطبيق، والتذكيرات بقت مظبوطة على الساعة، والتنبيه المسبق بيرن.",
+  "apk": {
+    "arm64-v8a": "https://github.com/SolmWork/khallik-fakerni/releases/download/v1.0.3/khallik-fakerni-arm64.apk",
+    "armeabi-v7a": "https://github.com/SolmWork/khallik-fakerni/releases/download/v1.0.3/khallik-fakerni-arm32.apk",
+    "universal": "https://github.com/SolmWork/khallik-fakerni/releases/download/v1.0.3/khallik-fakerni-all.apk"
+  }
+}

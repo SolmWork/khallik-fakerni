@@ -1,0 +1,21 @@
+# Turns the files in upload/ into a release, so phones find the new version
+# at releases/latest/download/update.json.
+name: Publish release
+on:
+  push:
+    branches: [upload]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version upload/update.json)
+          gh release create "v$version" upload/*.apk upload/update.json \
+            --repo "$GITHUB_REPOSITORY" --target main \
+            --title "خليك فاكرني $version" --notes-file upload/notes.md --latest
