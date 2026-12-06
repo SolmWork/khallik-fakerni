@@ -1,0 +1,9 @@
+{
+  "version": "1.1.1",
+  "notes": "حدد العنوان بالظبط من جوجل ماب (دوس «مشاركة» هناك واختار «خليك فاكرني»)، واحفظ الأشخاص واربط بيهم أرقامهم وعناوينهم وتذكيراتهم، والمساعد بقى بيفهم أكتر وبيقرالك جدولك بصوته.",
+  "apk": {
+    "arm64-v8a": "https://github.com/SolmWork/khallik-fakerni/releases/download/v1.1.1/khallik-fakerni-arm64.apk",
+    "armeabi-v7a": "https://github.com/SolmWork/khallik-fakerni/releases/download/v1.1.1/khallik-fakerni-arm32.apk",
+    "universal": "https://github.com/SolmWork/khallik-fakerni/releases/download/v1.1.1/khallik-fakerni-all.apk"
+  }
+}
